@@ -1,0 +1,464 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, div, section, main, figure, aside, article, footer {
+    display: block;
+}
+
+body {
+    width: auto;
+    height: auto;
+    background-color: black;
+    margin: 0 auto; 
+}
+
+ header, main, footer {
+    width: 796px;
+    height: auto;
+    margin: 0 auto;
+}
+
+header {
+    width: 796px;
+    height: 192px;
+    background-color: white;
+}
+
+#logo {
+    width: 169px;
+    height: 111px;
+    float: left;
+    margin-top: 60px;
+    margin-left: 25px;
+}
+
+#mainNav {
+    width: 602px;
+    height: 77px;
+    background-color:#e0e0e0;
+    float: left;
+    margin-top: 80px;
+    background-repeat: no-repeat;
+}
+
+main {
+    width: 796px;
+    height: 2511px; 
+}
+
+
+#presentacion {
+    width: 795px;
+    height: 450px; 
+}
+
+.textoMorat {
+    width: 751px;
+    height: auto;
+    margin-left: 26px;
+    background-color: black;
+    border-radius: 30px 30px 30px 30px;
+    text-align: center;
+    border-style: solid 3px white;
+    position: relative;
+    top: -70px;  
+}
+
+
+#seccionTriple {
+    width: 796px;
+    height: auto;
+    float: left;
+    margin-top: -50px;
+}
+
+#conciertos {
+    width: 252px;
+    height: 244px;
+    background-color: #e0e0e0;
+    float: left;
+    margin-right: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 30px 30px 30px 30px;
+    
+}
+
+
+#entrevistas {
+    width: 252px;
+    height: 244px;
+    background-color: #e0e0e0;
+    float: left;
+    margin-right: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 30px 30px 30px 30px;
+    
+    
+}
+
+
+#noticias {
+    width: 252px;
+    height: 244px;
+    background-color: #e0e0e0;
+    float: left;
+    margin-right: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 30px 30px 30px 30px;
+    
+}
+
+
+#bannerEstadios {
+    width: 795px; 
+    height: 296px;
+    float: left;
+    
+}
+
+.titulogrande1 {
+    width: 796px;
+    height: 98px;
+    float: left;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+#city {
+    width: 796px;
+    height: 285px;
+    float: left;
+   
+}
+
+
+#madrid {
+    width: 225px;
+    height: 276px;
+    background-image: url(imagenes/cuerpoUno.png);
+    background-repeat: no-repeat;
+    float: left;
+    margin-right: 37px;
+    margin-left: 20px;
+}
+
+#madrid figure {
+    margin-top: 181px;
+    margin-left: 50px;
+}
+
+#caracas {
+    width: 225px;
+    height: 276px;
+    background-image: url(imagenes/cuerpoDospng.png);
+    background-repeat: no-repeat;
+    float: left;
+    margin-right: 37px;
+}
+
+
+#caracas figure {
+    margin-top: 181px;
+    margin-left: 42px; 
+}
+
+#bogota {
+    width: 225px;
+    height: 276px;
+    background-image: url(imagenes/cuerpoTres.png);
+    background-repeat: no-repeat;
+    float: left;
+}
+
+#bogota figure {
+    margin-top: 159px;
+    margin-left: 54px;
+  
+}
+
+
+.titulogrande2 {
+    width: 796px;
+    height: 98px;
+    float: left;
+    text-align: center;
+    margin-top: 30px; 
+}
+
+
+#segundaseccion {
+     width: 796px;
+    height: auto;
+    float: left;
+    margin-top: -50px;
+}
+
+.shop1 {
+    width: 252px;
+    height: 244px;
+    background-color: #e0e0e0;
+    float: left;
+    margin-right: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 30px 30px 30px 30px;
+}
+
+.shop1 figure {
+    margin-top: 47px;
+}
+
+
+.shop2 {
+    width: 252px;
+    height: 244px;
+    background-color: #e0e0e0;
+    float: left;
+    margin-right: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 30px 30px 30px 30px;
+}
+
+.shop2 figure {
+    margin-top: 47px;
+}
+
+.shop3 {
+    width: 252px;
+    height: 244px;
+    background-color: #e0e0e0;
+    float: left;
+    margin-right: 12px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 30px 30px 30px 30px; 
+}
+
+.shop3 figure {
+    margin-top: 47px;
+}
+
+
+.textoVideo figure {
+    margin-left: 448px;
+    margin-top: -170px;    
+}
+
+.colab figure {
+    margin-top: 150px;
+    
+}
+
+.spoty {
+    margin-left: 500px;
+    margin-top: -300px;
+}
+
+
+
+/*control textos*/
+
+p {
+    font-family: sans-serif;
+    font-size: 9pt;
+    color: black;
+    text-align: center;
+    
+}
+
+.blanco {
+    font-family: sans-serif;
+    font-size: 12pt;
+    padding: 13px 10px 13px 10px;
+    color:white;
+}
+
+
+h1 {
+    display: none;
+}
+
+.centrar {
+    margin-left: 48px;
+}
+
+.centrar2 {
+    margin-left: 28px;
+}
+
+.centrar3 {
+    margin-left: 42px;
+}
+
+h5 {
+    font-family: sans-serif;
+    color: black;
+    font-size: 11px;
+    text-align: center;
+    margin-left: 22px;
+    margin-right: 22px;
+}
+
+h6 {
+    font-family: sans-serif;
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    background-color: black;
+    padding: 8px 30px 8px 30px;
+}
+    
+.bog {
+    margin-top: 13px;
+    
+}
+
+.mas {
+    text-align: right;
+    margin-top:8px;
+    margin-right: 20px;
+    
+}
+
+.mas1 {
+    text-align: center;
+    margin-top:5px;
+    margin-left: 20px;
+}
+
+
+.mas2 {
+    text-align: center;
+    margin-top:27px;
+    margin-left: 20px;
+}
+
+
+.mas3 {
+    text-align: center;
+    margin-top:15px;
+    margin-left: 20px;
+}
+
+.fb {
+    margin-top: 100px;
+    margin-left: 300px;
+}
+
+.x {
+    margin-top:-43px;
+    margin-left: 350px;
+    
+}
+
+.tiktok {
+ margin-top:  -43px;
+    margin-left: 400px;
+}
+
+.insta {
+ margin-top:  -43px;
+    margin-left: 450px;
+}
+
+
+.copy {
+    font-family: sans-serif;
+    color: white;
+    font-size: 10px;
+    
+}
+
+
+
+
+.presentacion {
+    font-family: sans-serif;
+    font-size: 9pt; 
+    color: lightgray;
+    
+}
+
+#mainNav li {
+    display: inline-block;
+    
+    
+}
+
+
+#mainNav ul li {
+    list-style-type: none;
+    display: inline-block;
+    
+}
+
+
+
+
+nav#Inte ul li a, nav ul li#Inte a:link{
+    width: 145px;
+    height: 0; 
+    float: left;
+    padding-top:45px;
+    
+    overflow: hidden;  
+}
+
+
+
+nav#Gale ul li a, nav ul li#Gale a:link{
+    width: 78px;
+    height: 0; 
+    float: left;
+    padding-top: 30px;
+    padding-right: 10px;
+    overflow: hidden;  
+}
+
+
+nav#Cont ul li a, nav ul li#Cont a:link{
+    width: 110px;
+    height: 0; 
+    float: left;
+    padding-top: 24px;
+    padding-left: 10px;
+    overflow: hidden;  
+}
+
+
+
+
+/*control navegadores*/ 
+
+
+mainNav ul li#Inte a, nav ul li#Inte a:link{
+    background-image: url(imagenes/integrantes.png);
+    background-repeat: no-repeat;
+     
+}
+
+
+mainNav ul li#Gale a, nav ul li#Gale a:link {
+    background-image: url(imagenes/galeria.png);
+    background-repeat: no-repeat;
+     
+}
+
+mainNav ul li#Cont a, nav ul li#Cont a:link {
+    background-image: url(imagenes/contacto.png);
+    background-repeat: no-repeat;
+     
+}
+
+
+
+
+
+
